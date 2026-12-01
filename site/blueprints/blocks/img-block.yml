@@ -130,7 +130,7 @@ fields:
   alignment:
     label: Alignment
     type: select
-    default: full
+    default: d-row
     options:
       - value: d-row
         text: Image M to the left
