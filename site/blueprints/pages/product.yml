@@ -48,7 +48,6 @@ columns:
           design:
             label: Design
             type: text
-            help: 'If present it will be shown inside the main Products page.'
 
           measures:
             label: Size

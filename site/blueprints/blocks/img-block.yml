@@ -21,8 +21,15 @@ fields:
     label: Image L (Full width)
     type: files
     max: 1
-    accepts:
-      mime: image/*
+    when:
+      img_layout: full
+
+  full_w_img_mobile:
+    label: Mobile image L (Full width)
+    type: files
+    max: 1
+    uploads: default-mobile
+    query: page.images.template('default-mobile')
     when:
       img_layout: full
 
@@ -31,8 +38,6 @@ fields:
     label: Image M (2/3)
     type: files
     max: 1
-    accepts:
-      mime: image/*
     when:
       img_layout: m-s
     width: 2/3
@@ -41,10 +46,28 @@ fields:
     label: Image S (1/3)
     type: files
     max: 2
-    accepts:
-      mime: image/*
     when:
       img_layout: m-s
+    width: 1/3
+
+  medium_img_mobile:
+    label: Mobile image M (2/3)
+    type: files
+    max: 1
+    when:
+      img_layout: m-s
+    uploads: default-mobile
+    query: page.images.template('default-mobile')
+    width: 2/3
+
+  small_img_mobile:
+    label: Mobile image S (1/3)
+    type: files
+    max: 2
+    when:
+      img_layout: m-s
+    uploads: default-mobile
+    query: page.images.template('default-mobile')
     width: 1/3
 
   # ── S + S + S ─────────────────────────────
@@ -52,8 +75,6 @@ fields:
     label: "Left image/s"
     type: files
     max: 2
-    accepts:
-      mime: image/*
     when:
       img_layout: s-s-s
     width: 1/3
@@ -62,8 +83,6 @@ fields:
     label: "Center image/s"
     type: files
     max: 2
-    accepts:
-      mime: image/*
     when:
       img_layout: s-s-s
     width: 1/3
@@ -72,11 +91,40 @@ fields:
     label: "Right image/s"
     type: files
     max: 1
-    accepts:
-      mime: image/*
     when:
       img_layout: s-s-s
     width: 1/3
+
+  image_s1_mobile:
+    label: "Mobile left image/s"
+    type: files
+    max: 2
+    when:
+      img_layout: s-s-s
+    width: 1/3
+    uploads: default-mobile
+    query: page.images.template('default-mobile')
+    help: 'For all mobile slots: if uploading more than one image, please respect the same order as in desktop versions.'
+
+  image_s2_mobile:
+    label: "Mobile center image/s"
+    type: files
+    max: 2
+    when:
+      img_layout: s-s-s
+    width: 1/3
+    uploads: default-mobile
+    query: page.images.template('default-mobile')
+
+  image_s3_mobile:
+    label: "Mobile right image/s"
+    type: files
+    max: 1
+    when:
+      img_layout: s-s-s
+    width: 1/3
+    uploads: default-mobile
+    query: page.images.template('default-mobile')
 
   # Alignment
   alignment:

@@ -8,8 +8,10 @@ fields:
     label: "Vertical crop on mobile?"
     type: toggle
     default: false
+    help: This setting will be ignored when a mobile image is uploaded.
 
   addSpaceBelowMobile:
     label: "Add space below image on mobile?"
     type: toggle
     default: false
+    help: This setting will be ignored when a mobile image is uploaded.

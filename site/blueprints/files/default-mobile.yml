@@ -1,0 +1,5 @@
+fields:
+  addSpaceBelowMobile:
+    label: "Add space below image on mobile?"
+    type: toggle
+    default: false

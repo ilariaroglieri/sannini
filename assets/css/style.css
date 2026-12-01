@@ -1316,6 +1316,9 @@ footer {
   .m-half {
     width: 50%;
   }
+  figure img {
+    object-position: var(--focus-m, var(--focus, center));
+  }
   header #site-logo .inner-element {
     width: 100%;
     align-items: center;

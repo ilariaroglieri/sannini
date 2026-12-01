@@ -86,6 +86,10 @@
     width: 50%;
   }
 
+  figure img {
+    object-position: var(--focus-m, var(--focus, center));
+  }
+
   header {
     #site-logo {
       .inner-element {
